@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: Crann Bethadh
-- written: 2026-11-26 22:54:07
+- written: 2026-12-04 12:33:04
 
 ```json
 {
