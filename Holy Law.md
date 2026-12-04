@@ -14,4 +14,4 @@ War is a constant. War is unchanging. War is cruel. The dogma of old holds true 
 
 ---
 
-When the world froze, it was a cold day. The sky blought in greyish clouds. A few days more of winter, we thought. Nothing of it, we thought. But then the tempatures declined more and more. Our ships of iron froze like the seas we thought unfreezable. 
+When the world froze, it was a cold day. The sky blought in greyish clouds. A few days more of winter, we thought. Nothing of it, we thought. But then the tempatures declined more and more. Our ships of iron froze like the seas we thought unfreezable. Yet we persisted, fitted our warships with blades of metals and heat. Set out on our ships of valor and goods to lands perhaps warmer. 
