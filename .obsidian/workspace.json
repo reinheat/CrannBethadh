@@ -15,7 +15,7 @@
               "state": {
                 "file": "The Seven Hermetic Principles.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "The Seven Hermetic Principles"
@@ -228,11 +228,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e703a029adb7fa73",
+  "active": "75f9830f4f044d9d",
   "lastOpenFiles": [
-    "Esoterica MOC.md",
+    "TTRPG/GH-01.md",
     "TTRPG/Squad 3.md",
     "The Seven Hermetic Principles.md",
+    "Esoterica MOC.md",
     "Base Template.md",
     "Essays/The Tempting Manipulation in Othello, the Moor of Venice.md",
     "Creative Ideas MOC.md",
@@ -240,7 +241,6 @@
     "The King In Yellow.md",
     "Holy Law.md",
     "TTRPG/SQ3 - Session 1.md",
-    "TTRPG/GH-01.md",
     "Prescripts",
     "TTRPG/GBPOI.md",
     "GH-01.md",

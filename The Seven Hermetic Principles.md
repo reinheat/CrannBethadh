@@ -15,6 +15,13 @@ date: 2026-12-05
 	- Rhythm
 	- Cause & Effect
 	- Gender
-- Mentalism
-- Correspondence
-- Vibra
+- **Mentalism**
+	- The world is created by our mind
+	- Your thoughts create life experiences
+	- 
+- **Correspondence**
+- **Vibration**
+- **Polarity**
+- **Rhythm**
+- **Cause & Effect**
+- **Gender**
