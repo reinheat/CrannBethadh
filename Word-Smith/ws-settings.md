@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: Crann Bethadh
-- written: 2026-12-04 12:33:04
+- written: 2026-12-05 14:21:51
 
 ```json
 {
@@ -79,7 +79,7 @@ not the plugin folder — can get everything back.
   "focusedFileMode": false,
   "enableTypewriter": false,
   "editorPaddingH": 100,
-  "zenEnabled": false,
+  "zenEnabled": true,
   "zenTitlebarMatch": true,
   "enableLetterbox": false,
   "letterboxLines": 8,
@@ -209,7 +209,7 @@ not the plugin folder — can get everything back.
   "justifyText": true,
   "centerHeadings": false,
   "paragraphNumbers": false,
-  "markSpaces": true,
+  "markSpaces": false,
   "markersEnabled": true,
   "markTabs": true,
   "markParagraphs": true,
