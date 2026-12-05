@@ -17,4 +17,4 @@ tags:
 - [[Death's Due]] - A pirate game, inspired by [[Pirates of the Caribbean]], steal the vessel of death and see if you can manage to pawn it off before Death returns the favor. 
 - [[Squad 3]] - A CAIN game, inspired by the likes of Chainsaw Man and SPC, watch as a squad of prison exorcists attempt to navigate the world of CAIN politics
 - [[Holy Law]]
-- 
+- [[The King In Yellow]]
