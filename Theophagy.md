@@ -17,4 +17,4 @@ Many years ago, the universe was empty. And in its emptiness was a hole. And in 
 # The Apostates
 The Apostates ascribe a group of gods, they are characterized by their lineage to Those Who Danced The World Once as well as their participation in The Cannibalizing of Rights, an event that lead to the death of He Who Danced The World Once and She Who Danced The World Once. 
 
-The First Apostates, also known as the Great Children or the Parricidal Apostates, are Weal, Woe, Here, and There. Having been born to the Dance of Life, each of the four were born was aspects of divine right, 
+The First Apostates, also known as the Great Children or the Parricidal Apostates, are Weal, Woe, Here, and There. Having been born to the Dance of Life, each of the four were born was aspects of divine right. 
