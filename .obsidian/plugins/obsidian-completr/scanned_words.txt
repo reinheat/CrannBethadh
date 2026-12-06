@@ -2488,3 +2488,9 @@ Dance
 aspects
 tets
 frac
+habits
+small
+assumed
+big
+vise
+versa
