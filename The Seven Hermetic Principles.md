@@ -22,7 +22,7 @@ date: 2026-12-05
 	- 
 - **Correspondence**
 	- "As above, so below; as below so above."[^1]
-	- 
+	- Your habits when it comes to small things 
 - **Vibration**
 	- "Nothing rests; everything moves; everything vibrates."[^1]
 	- 
