@@ -17,4 +17,4 @@ Many years ago, the universe was empty. And in its emptiness was a hole. And in 
 # The Apostates
 The Apostates ascribe a group of gods, they are characterized by their lineage to Those Who Danced The World Once as well as their participation in The cannibalizing of rights, an event that lead to the death of He Who Danced The World Once and She Who Danced The World Once. 
 
-Th
+There are a total of four[?] first Apostates and a myriad of following Apostates.
