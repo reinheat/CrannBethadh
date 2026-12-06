@@ -2474,3 +2474,8 @@ total
 myriad
 following
 Cannibalizing
+Rights
+Sanguine
+Choleric
+Melancholic
+Phlegmatic
