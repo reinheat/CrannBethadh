@@ -18,3 +18,4 @@ tags:
 - [[Squad 3]] - A CAIN game, inspired by the likes of Chainsaw Man and SPC, watch as a squad of prison exorcists attempt to navigate the world of CAIN politics
 - [[Holy Law]]
 - [[The King In Yellow]]
+- [[THEY SHRANK NEW YORK!]]
